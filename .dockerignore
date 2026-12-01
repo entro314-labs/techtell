@@ -6,8 +6,6 @@
 .env.*
 build
 dist
-coverage.out
-coverage.html
 *.prof
 *.pgo
 techtell

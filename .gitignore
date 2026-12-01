@@ -4,9 +4,7 @@ build/
 /techtell
 /techtell.exe
 
-# Test and profiling
-coverage.out
-coverage.html
+# Profiling
 *.prof
 *.pgo
 

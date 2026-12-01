@@ -109,9 +109,8 @@ make help           # list targets
 make setup          # install tools + deps
 make build          # build binary
 make run            # build + print version
-make test           # run tests (race + coverage)
 make lint           # run golangci-lint (or go vet fallback)
-make check          # fmt + lint + test
+make check          # fmt + lint
 make build-all      # cross-platform builds
 make release-check  # validate goreleaser config
 make release-snapshot
@@ -162,7 +161,6 @@ docker run --rm -it -v "$PWD:/workspace" techtell:latest
 
 The CI pipeline runs:
 
-- tests on Linux/macOS/Windows
 - linting (`golangci-lint`)
 - security scanning (`govulncheck`)
 - build verification
